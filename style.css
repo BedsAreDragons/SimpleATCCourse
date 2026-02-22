@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b1c2d;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #081420;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(to bottom, #0b1c2d, #132c44);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: #00ff99;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 20px;
+}
+
+.feature {
+    width: 30%;
+    text-align: center;
+}
+
+.course-container {
+    padding: 50px;
+}
+
+.module {
+    margin-bottom: 40px;
+}
+
+.module ul {
+    list-style: none;
+    padding: 0;
+}
+
+.module li {
+    margin-bottom: 10px;
+}
+
+.module a {
+    color: #00ff99;
+    text-decoration: none;
+}
+
+.lesson {
+    padding: 50px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.radio-box {
+    background-color: #132c44;
+    padding: 15px;
+    font-family: monospace;
+    margin: 20px 0;
+    border-left: 4px solid #00ff99;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #081420;
+}
